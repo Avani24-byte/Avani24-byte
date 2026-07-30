@@ -31,26 +31,23 @@
     <a href="mailto:avnichandan2465@gmail.com">Email</a>
   </p>
 
-  <h3>🌐 Connect With Me</h3>
+ ## 🌐 Connect With Me
 
-  <p align="left">
-    <a href="https://github.com/Avani24-byte">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
+<p align="left">
+  <a href="https://github.com/Avani24-byte">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-    <a href="https://www.linkedin.com/in/avani-j-c-b60114292">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
+  <a href="https://www.linkedin.com/in/avani-j-c-b60114292">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 
-    <a href="mailto:avnichandan2465@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-  </p>
+  <a href="mailto:avnichandan2465@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-  <img src="https://komarev.com/ghpvc/?username=Avani24-byte&style=flat-square&color=blue" alt="Profile Visits"/>
-</div>
-
-<br clear="all" />
+<img src="https://komarev.com/ghpvc/?username=Avani24-byte&style=flat-square&color=blue" alt="Profile Visits"/>
 
 ---
 
